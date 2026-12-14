@@ -84,3 +84,11 @@ The star schema provides several benefits:
 - Provides a foundation for scalable business intelligence reporting.
 
 The resulting data model supports the development of an integrated Power BI dashboard for analysing the company's financial and operational performance.
+
+### 📸 Data Model – Star Schema
+
+The following diagram illustrates the Power BI data
+model, showing the relationships between the fact
+and dimension tables.
+
+![Power BI Data Model](images/data-model.png)
