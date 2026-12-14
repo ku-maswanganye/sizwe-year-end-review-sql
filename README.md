@@ -1,10 +1,12 @@
-# 🌱 Sizwe Coffee Year-End Review
+# 🌱 Sizwe Coffee Power BI Report
 ## 📖 Project Overview
-Sizwe Coffee (Pty) Ltd is a fictional coffee roastery and wholesale supplier based in Isando, Johannesbury, with second distribution centre in Epping, Cape Town. It roasts green beans and sells to about 1,400 business customers; grocery chains, restaurant groups, independpent cafes, hotels and offices. However, it does not own retail stores of its own.
+Sizwe Coffee roasts and distributes coffee to wholesale customers and to subscription accounts across South Africa. The monthly executive pack is currently built by hand in Excel. It usually takes two days and nobody fully trusts it.
 
-This project involves developing an interactive Power BI dashboard for a coffee manufacturing company to analyse its financial and operational performance.
+As a junior data analyst, I have been tasked by Nomsa Dlamini, the Financial Director and Bongani Twala, the National Sales Manager to create and design a Power BI dashboard to replace the old system of building monthly executive reports in Excel. 
 
-The dashboard transforms raw business data into meaningful insights, enabling management to monitor sales performance, evaluate sales representative effectiveness, assess customer activity, and analyse accounts receivable.
+The dashboard should be interactive to allow Sizwe Coffee to analyse its financial and operational performance.
+
+The dashboard should also transform raw business data into meaningful insights, enabling management to monitor sales performance, evaluate sales representative effectiveness, assess customer activity, and analyse accounts receivable.
 
 The primary objective is to provide a consolidated view of business performance and support data-driven decision-making.
 
@@ -42,36 +44,104 @@ The dashboard was developed to:
 | Data Modelling | Development of a relational star schema |
 | Microsoft Excel | Supporting data inspection and validation |
 
-## 🗂️ Data Model
+## 📂 Dataset
 
-The project uses a relational data model designed to support efficient reporting and analysis.
+The dataset consists of eight original source tables containing information relating to sales transactions, customers, products, sales representatives, customer visits, accounts receivable, and trade promotions.
 
-The data model incorporates sales, customer, product, sales representative, customer visit, accounts receivable, and trade promotion information.
+### Source Tables
 
-Key modelling activities included:
+| Dataset | Description |
+|---|---|
+| `sizwe_sales_orders` | Contains sales order information, including order dates and delivery dates. |
+| `sizwe_sales_lines` | Contains individual sales order line details, including products, quantities, and sales values. |
+| `sizwe_customers` | Contains customer information and associated sales representative details. |
+| `sizwe_products` | Contains product information and attributes used for product-level analysis. |
+| `sizwe_reps` | Contains sales representative information. |
+| `sizwe_reps_visits` | Records customer visits conducted by sales representatives and the outcomes of those visits. |
+| `sizwe_ar_ledger` | Contains accounts receivable information used to analyse outstanding balances, settlements, and overdue accounts. |
+| `sizwe_trade_promotions` | Contains trade promotion information used to support promotional analysis. |
 
-- Data cleaning and transformation using Power Query.
-- Establishing appropriate relationships between tables.
-- Creating fact and dimension tables.
-- Implementing active and inactive relationships where required.
-- Developing a dedicated measures table for DAX calculations.
-- Creating a financial date table based on a July–June financial year.
+### Data Preparation
 
-The company's financial year runs from **1 July to 30 June**.
+The source data was prepared and transformed using Power Query in Power BI.
 
-## 📈 Dashboard Pages
+Key preparation activities included:
+
+- Reviewing the structure and contents of the source tables.
+- Checking data quality and identifying missing or invalid values.
+- Verifying data types for identifiers, dates, numerical values, and monetary fields.
+- Transforming and combining relevant source tables.
+- Preparing fact and dimension tables for the data model.
+- Establishing relationships between the tables.
+
+### Dataset Scope
+
+The dataset supports the analysis of several business areas:
+
+- Sales revenue and sales performance.
+- Customer and product performance.
+- Sales representative activity and performance.
+- Accounts receivable and collection efficiency.
+- Trade promotions.
+
+The prepared dataset provides the foundation for the Power BI data model and the development of financial and operational performance indicators.
+
+## 📊 Dashboard Pages
+
+The Power BI dashboard consists of five analytical pages, each designed to provide insights into a different aspect of the company's financial and operational performance.
 
 ### 1. Executive Overview
-Provides management with a high-level overview of business performance through key performance indicators and supporting visualisations.
+Provides management with a consolidated overview of business performance through key performance indicators (KPIs) and supporting visualisations.
+
+![Alt text describing the image](images/ss-executive-overview.png)
+
+The page highlights key financial and operational metrics to help management assess the overall performance of the business.
 
 ### 2. Sales Performance Analysis
-Examines sales trends and performance across financial years, products, customers, and sales channels.
+Examines sales performance across financial years, products, customers, and sales channels.
 
-### 3. Sales Representative Analysis
-Evaluates sales representative performance by comparing sales generated against individual targets and analysing customer visit activity.
+![Alt text describing the image](images/ss-sales-performance-analysis.png)
 
-### 4. Accounts Receivable Analysis
+The analysis focuses on:
+- Sales revenue trends.
+- Actual sales compared with annual targets.
+- Financial year-on-year sales growth.
+- Product and sales channel performance.
+
+### 3. Customer Analysis
+Evaluates customer performance and purchasing contributions to identify valuable customer relationships and potential growth opportunities.
+
+![Alt text describing the image](images/ss-customer-analysis.png)
+
+The analysis focuses on:
+- Customer sales contributions.
+- Top-performing customers.
+- Customer segmentation.
+- Revenue distribution across customer segments.
+- Identifying customers who contribute significantly to overall sales.
+
+### 4. Sales Representative Analysis
+Evaluates sales representative performance by comparing actual sales against individual targets and analysing customer visit activity.
+
+![Alt text describing the image](images/ss-sales-rep-analysis.png)
+
+The analysis focuses on:
+- Sales performance against individual targets.
+- Sales representative contributions.
+- Customer visits and engagement.
+- Differences in sales representative performance.
+
+### 5. Accounts Receivable Analysis
 Provides insight into outstanding receivables, overdue balances, and collection performance to support working capital management.
+
+![Alt text describing the image](images/ss-accounts-receivable-analysis.png)
+
+The analysis focuses on:
+- Outstanding receivables.
+- Overdue receivables.
+- Overdue receivables as a percentage of outstanding balances.
+- Weighted average days to settle accounts.
+- Customer payment and collection performance.
 
 ## 💡 Key Business Insights
 
@@ -144,8 +214,6 @@ This project demonstrates the practical application of data analytics, financial
 It highlights how business data can be transformed into meaningful information to support financial performance monitoring and management decision-making.
 
 ---
-
-**Tools:** Power BI | Power Query | DAX | Data Modelling
 
 ## References
 
