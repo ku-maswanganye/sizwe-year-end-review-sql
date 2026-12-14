@@ -93,14 +93,14 @@ The Power BI dashboard consists of five analytical pages, each designed to provi
 ### 1. Executive Overview
 Provides management with a consolidated overview of business performance through key performance indicators (KPIs) and supporting visualisations.
 
-![Alt text describing the image](images/ss-executive-overview.png)
+![Executive Overview Dashboard](images/ss-executive-overview.png)
 
 The page highlights key financial and operational metrics to help management assess the overall performance of the business.
 
 ### 2. Sales Performance Analysis
 Examines sales performance across financial years, products, customers, and sales channels.
 
-![Alt text describing the image](images/ss-sales-performance-analysis.png)
+![Sales Performance Analysis Dashboard](images/ss-sales-performance-analysis.png)
 
 The analysis focuses on:
 - Sales revenue trends.
@@ -111,7 +111,7 @@ The analysis focuses on:
 ### 3. Customer Analysis
 Evaluates customer performance and purchasing contributions to identify valuable customer relationships and potential growth opportunities.
 
-![Alt text describing the image](images/ss-customer-analysis.png)
+![Customer Analysis Dashboard](images/ss-customer-analysis.png)
 
 The analysis focuses on:
 - Customer sales contributions.
@@ -123,7 +123,7 @@ The analysis focuses on:
 ### 4. Sales Representative Analysis
 Evaluates sales representative performance by comparing actual sales against individual targets and analysing customer visit activity.
 
-![Alt text describing the image](images/ss-sales-rep-analysis.png)
+![Sales Representative Analysis Dashboard](images/ss-sales-rep-analysis.png)
 
 The analysis focuses on:
 - Sales performance against individual targets.
@@ -134,7 +134,7 @@ The analysis focuses on:
 ### 5. Accounts Receivable Analysis
 Provides insight into outstanding receivables, overdue balances, and collection performance to support working capital management.
 
-![Alt text describing the image](images/ss-accounts-receivable-analysis.png)
+![Accounts Receivable Analysis Dashboard](images/ss-accounts-receivable-analysis.png)
 
 The analysis focuses on:
 - Outstanding receivables.
@@ -215,10 +215,13 @@ It highlights how business data can be transformed into meaningful information t
 
 ---
 
-## References
-
+## 🔗 References
+- GitHub Docs: [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- Mantiya, C. (2026) *Nova Retail Group - Sales Analytics* [Computer program] Commit 86be6ff. Available at: github.com (Accessed: 23 November 2026)
+- Microsoft Learn: [Understand star schema and the importance for Power BI](https://learn.microsoft.com/en-us/power-bi/guidance/star-schema)
+- Sonjca, A. (2026) *Data Analytics Portfolio* [Computer program] Commit c161940. Available at: github.com (Accessed: 23 November 2026)
 
 ## 👤 Author
 Kutlwano Maswangnaye
 
-This project forms part of my ongoing development in finance, accounting, data analysis, and technology.
+*This project forms part of my ongoing development in finance, accounting, data analysis, and technology.*
