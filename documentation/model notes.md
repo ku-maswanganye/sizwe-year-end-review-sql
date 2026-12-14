@@ -91,4 +91,4 @@ The following diagram illustrates the Power BI data
 model, showing the relationships between the fact
 and dimension tables.
 
-![Power BI Data Model](images/ss-data-model.png)
+!{[Alt test describing the image](images/ss-data-model.png)
