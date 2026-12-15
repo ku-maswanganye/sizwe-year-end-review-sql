@@ -50,6 +50,14 @@ Management should therefore consider:
 - Reducing excessive dependence on a small number of customers.
 - Evaluating customer payment behaviour alongside sales contributions.
 
+**Limitation of the Accounts Receivable Data**
+
+The `ar_ledger` dataset contains due dates extending only up to **26 August 2025**. This limits the ability to assess the company's receivables position beyond this date.
+
+Consequently, the overdue receivables balance, overdue receivables percentage, and collection performance may be distorted because the dataset does not provide a complete view of subsequent credit transactions and settlements. The weighted average settlement period may also be affected.
+
+Management should therefore interpret the accounts receivable indicators with caution, as they may not accurately represent the company's current liquidity and collection position.
+
 **Conclusion:** Customer contribution and segmentation should be considered when evaluating revenue sustainability. Management should balance customer retention and growth opportunities with customer profitability and credit risk.
 
 ### 5. Sales Representative Analysis
